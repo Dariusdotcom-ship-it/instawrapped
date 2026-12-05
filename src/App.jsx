@@ -1,5 +1,6 @@
 
 import { useState, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import JSZip from 'jszip'
 import './App.css'
 import Story from './Story'
@@ -473,6 +474,7 @@ function App() {
           onClose={() => setShowStory(false)}
         />
       )}
+      <Analytics />
     </main>
   )
 }
